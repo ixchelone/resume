@@ -33,7 +33,24 @@
 
   buttons.forEach(function (button) {
     button.addEventListener('click', function () {
-      applyTheme(button.getAttribute('data-theme-choice'), true);
+      var selectedTheme = button.getAttribute('data-theme-choice');
+      var currentTheme = root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+      var nextTheme = selectedTheme === currentTheme
+        ? (currentTheme === 'dark' ? 'light' : 'dark')
+        : selectedTheme;
+
+      applyTheme(nextTheme, true);
+    });
+  });
+
+  document.querySelectorAll('.theme-toggle').forEach(function (toggle) {
+    toggle.addEventListener('click', function (event) {
+      if (event.target.closest('[data-theme-choice]')) {
+        return;
+      }
+
+      var currentTheme = root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+      applyTheme(currentTheme === 'dark' ? 'light' : 'dark', true);
     });
   });
 })();
