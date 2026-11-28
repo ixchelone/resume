@@ -325,21 +325,6 @@ Příklad kroku:
 
 **Akceptace:** syntakticky chybný JSON nemůže projít do production deploymentu.
 
-## P1.7 – Opravit CSS syntaxi a odstranit duplicity
-
-**Soubor:** `assets/css/resume-override.css`.
-
-- [ ] Opravit neuzavřený komentář začínající `/* Intro heading` kolem řádku 94.
-- [ ] Zajistit, aby `.intro-title` a `.intro-subtitle` byly aktivní CSS selektory.
-- [ ] Zkontrolovat správné uzavření komentářů v celém CSS souboru.
-- [ ] Sloučit duplicitní `@media (min-width: 992px)` pravidla pro horizontální padding sekcí.
-- [ ] Vyhledat všechny výskyty `hr.m-0` v projektu a theme.
-- [ ] Pokud již nejsou používány, odstranit nevyužité pravidlo `hr.m-0`.
-- [ ] Ověřit, že společné paddingy a inset section dividers zůstávají beze změny.
-- [ ] Otestovat About heading/subtitle, Credentials headings a mobilní zobrazení.
-
-**Akceptace:** CSS je syntakticky správné, intro selektory se aplikují a nejsou zbytečně duplikovaná pravidla.
-
 ---
 
 # P2 – PDF Worker a technická údržba
