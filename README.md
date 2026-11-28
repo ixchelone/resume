@@ -6,7 +6,7 @@
 [![Theme](https://img.shields.io/badge/-Resume%20Theme-6f42c1?style=flat-square)](https://github.com/eddiewebb/hugo-resume)
 [![Cloudflare Pages](https://img.shields.io/badge/-Cloudflare%20Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://pages.cloudflare.com/)
 [![Cloudflare Worker](https://img.shields.io/badge/-Cloudflare%20Worker-1f2937?style=flat-square&logo=cloudflare&logoColor=F38020)](https://developers.cloudflare.com/pages/functions/advanced-mode/)
-[![Formspree](https://img.shields.io/badge/Formspree-contact%20form-EF6B4A?style=flat-square)](https://formspree.io/)
+[![Formspree](https://img.shields.io/badge/-Formspree-723257?style=flat-square)](https://formspree.io/)
 [![Credentials](https://img.shields.io/badge/-%F0%9F%93%84%20Credentials-86198f?style=flat-square)](https://github.com/ixchelone/resume/releases/tag/credentials)
 [![MIT](https://img.shields.io/static/v1?label=&message=MIT&color=0066cc&style=flat-square&logo=opensourceinitiative&logoColor=white)](LICENSE)
 [![CC BY-NC-ND 4.0](https://img.shields.io/static/v1?label=&message=CC%20BY-NC-ND%204.0&color=555555&style=flat-square&logo=creativecommons&logoColor=white)](LICENSE-CC)
