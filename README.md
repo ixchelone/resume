@@ -40,7 +40,7 @@ Static résumé site with selected work, skills, and certifications; PDFs render
 - Clean, minimal site built with **Hugo**
 - Deployed on **Cloudflare Pages**
 - PDFs via **GitHub Releases**, proxied inline by a **Cloudflare Pages Worker**
-- **Contact form** powered by [Formspree](https://formspree.io/), with submission and field-level error feedback
+- **Contact form** powered by Formspree, with submission and field-level error feedback
 - **Hugo Resume** theme with custom tweaks
 - **Light and dark modes**, switchable from the navbar and remembered across visits
 - Config-driven **navbar brand icon** (SVG by default) with intrinsic width/height, cumulative layout shift (CLS)–safe, and accessible labels from `params.brandName` (fallback `.Site.Title`) — see [Navbar brand icon](#navbar-brand-icon-profileimage)
